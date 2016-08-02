@@ -1,6 +1,7 @@
 Expected output:
 
-`Running test_00...
+```
+Running test_00...
 
 Object ID 0, index 0, at position (1, 1) and velocity (0, 0).
 Object ID 1, index 1, at position (-1, 2) and velocity (0, 0).
@@ -24,4 +25,5 @@ Object ID 2, index 1, at position (0.5, 0.5) and velocity (0, 0).
  Removing B
 Object ID 2, index 0, at position (0.5, 0.5) and velocity (0, 0).
 
-Process finished with exit code 0`
+Process finished with exit code 0
+```
